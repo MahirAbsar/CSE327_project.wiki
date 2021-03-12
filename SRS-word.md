@@ -206,8 +206,8 @@ Confirmation
 **4.	Appendices**
 
 Glossary:
-Term	Definition
-Admin	System administration who is given specific permission for managing and controlling the system
-User	A customer visiting the page
-Wish	A desirable level of achievement 
-User	Someone who can access the internet
+> Term	Definition> 
+> Admin	System administration who is given specific permission for managing and controlling the system
+> User	A customer visiting the page
+> Wish	A desirable level of achievement 
+> User	Someone who can access the internet
