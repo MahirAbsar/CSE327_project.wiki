@@ -26,48 +26,9 @@ _Riaz Rahman Rafi    (ID: 1620590642)_
 
 March 11th, 2021
 
-Contents 
-1. Introduction                                                                                              1
-1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . 1
-1.2 Document Conventions   . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ..  .1
-1.3 Intended Audience and Reading Suggestions  . . . . . . . . . . . . . . . .. . . . . . . .  . . . .  1
-1.4 Product Scope . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1 
-1.5 Risk Definition  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
-1.6 References   . . . . .  . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . .  2
 
-2. Overall Description                                                                                   2
-2.1 User Classes and Characteristics . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . .   2
-2.2 User Needs . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  3 
-2.3 Operating Environment . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . .  3
-2.4 Constraints . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
-2.5 Assumptions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  .3
-
-3 Requirements                                                                                              4
-3.1 Functional Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . 4
-1.	Register . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .4
-2.	Log In . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . . . . . . . . . . .. .4
-3.	Product Add, Update & Delete . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4-5
-4.	Searching  . . . . . . . . . . .. . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . .  . . . .  5 
-5.	Add to Cart. . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . .5
-6.	Request Approved. . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . 5
-7.	Payment. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . .    6
-8.	Ratings. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . .   6
-9.	Frequently Asked Questions (FAQS) . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . .  6
-3.2 Non - functional Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  6
-
-1.	Portability . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . .  . .  6
-2.	Reliability . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . .  7
-3.	Availability . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . .  . . 7
-4.	Maintainability . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . .   7
-5.	Security . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . .  . . . . .  . . . . . . .  . . . . .    7
-6.	User Friendly . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . .  7
-7.	Performance . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . .   7
-8.	Efficient . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . .  . . . . . . . . . . . . . . . . . .. .   7
-9.	Safety . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . .     7
-10.	Privacy . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . .  7 
-4. Appendices 
-              1. Glossary. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . 7
-1.	Introduction                                                                     
+**1.	Introduction**
+                                                                     
 1.1	Purpose 
 The purpose of Software Requirements Specification (SRS) is to specify the description and specification for our web application “Food Wagon”. This document will clearly point out what we want to do with our project, how the client will interact with the system and how the admin will interact with it, also other developers will have a clear idea about our project when they go through this SRS and we can modify it later on. 
 1.2	Document Conventions
@@ -91,7 +52,8 @@ The web application has some restrictions in its usability. A customer cannot ad
 3.	“MySQL : MySQL Documentation.” https://dev.mysql.com/doc/ (accessed Mar. 10, 2021).
  
  
-2.  Overall description
+**2.  Overall description**
+
 2.1 User Classes and Characteristics 
 User classes
 The user classes are as follows-
@@ -122,8 +84,9 @@ The constraints are as follows-
 •	Our system doesn’t have a voice search command for the use
 2.5 Assumptions
 It is assumed that the people who will be using our application will have a good knowledge of English, and have an electronic device that will support a web browser like Chrome, Opera, Mozilla Firefox, etc. The user is also required to have an internet connection to access our application. 
- 
- 3. Requirements
+** **
+ **3. Requirements**
+
 3.1 Functional Requirements
 User Stories
 1.	Register
@@ -240,7 +203,7 @@ Confirmation
 	 Privacy: Personal data of this system should not disclose to anyone.
 
 
-4.	Appendices
+**4.	Appendices**
 
 Glossary:
 Term	Definition
