@@ -36,12 +36,12 @@ Main Title: Font: Times, Face: Bold, Size 18
 Sub Section Title: Font: Times, Face: Bold, Size 14
 Other Explanations: Font: Calibri, Face: Normal, Size: 12 
  
-1.3	Intended Audience and Reading Suggestions
+1.3	Intended Audience and Reading Suggestions:
 The intended audiences are Clients, Developers and Project Manager who will evaluate this project. Keeping readability in mind, we have not used any technical terms in this SRS of our project so that everybody can understand it properly. In addition, we have made this system a single vendor system for simplicities sake. For proper understanding, a reader should start sequentially as mentioned on the table of contents.
-1.4	Product Scope
+1.4	Product Scope:
 The purpose of this web application is to make it easier for people to order food specially, during this pandemic period. Also our objective is to make the user interface accessible to every age of people so that even an old person can easily get what he or she wants if that person has access to internet. Most of the current similar type application do not offer that much flexibility.
 
-1.5	Risk Definition
+1.5	Risk Definition:
 The web application has some restrictions in its usability. A customer cannot add a product to their wish-list, they have to add the product directly to the cart. Customers can only search a product by its name, not by its rating. Finally, if the price of a product changes after a customer buys it, then the system will not generate any alert signal for the customer.
  
  
