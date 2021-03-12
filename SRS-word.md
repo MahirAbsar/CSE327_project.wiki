@@ -29,7 +29,7 @@ March 11th, 2021
 
 **1.	Introduction**
                                                                      
-1.1	Purpose 
+1.1	Purpose: 
 The purpose of Software Requirements Specification (SRS) is to specify the description and specification for our web application “Food Wagon”. This document will clearly point out what we want to do with our project, how the client will interact with the system and how the admin will interact with it, also other developers will have a clear idea about our project when they go through this SRS and we can modify it later on. 
 1.2	Document Conventions
 Main Title: Font: Times, Face: Bold, Size 18
