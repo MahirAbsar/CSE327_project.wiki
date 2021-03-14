@@ -17,9 +17,23 @@
 * 1. Research on coding standards 
 * 2. Research on Doxygen documentation tool
 
-| Action   |	| Allocated team member(s) | 	  | Deadline   | 
-| ........ |    | ........................ |      | .........  |
-| Action-1 |	| MA, RR                   |      | 15/03/2021 | 
-| Action-2 | 	| JF, NA                   |      | 15/03/2021 |
+! Action     
+|-                          
+| Action-i |
+| Action-ii|
+
+
+! Allocated team member
+|-
+| MA, RR  |
+| JF, NA  | 
+
+! Deadline   
+|-                           
+| 15/03/2021 | 
+| 15/03/2021 |
+
+
+ 	     
 
 
