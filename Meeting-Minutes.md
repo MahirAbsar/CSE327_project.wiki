@@ -1,5 +1,5 @@
 
-**Date/Location:** 13/03/2021
+**Date/Location:** 13/03/2021 on slack
 
 **Attendees:** Jannatul Ferdaous (JF), Md. Mahir Absar Bin Mohsin(MA), 
            Md. Nahid Akhter(NA), Riaz Rahman Rafi (RR)               
