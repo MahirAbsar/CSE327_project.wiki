@@ -26,7 +26,11 @@ import os
 *  Class name:
 Class name will follow camel casing notations.* Example: class myclass
 *  Exception name:
-Same rule as class name
+Exception name will follow camel casing notations. 
+Exception name will follow camel casing notations. 
+* Example: namingException e 
+
+
 * Indentation:
 We will use 4 spaces per indentation level.
 * Example:
