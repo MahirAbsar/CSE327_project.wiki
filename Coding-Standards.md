@@ -17,10 +17,10 @@ It should be written in all capital letters.
    * Example: MAX_OVERFLOW.
 *  Method name:
 It would be same as variable name.
-* Example: get_name().
+  * Example: get_name().
 *  Package and model name:
 To import a model or any package, we will use lower case letters.For multiple word format,they should be separated by underscore (_).
-Example:
+* Example:
 import os
      from first_app import views
 *  Class name:
@@ -29,7 +29,7 @@ Class name will follow camel casing notations.* Example: class myclass
 Same rule as class name
 * Indentation:
 We will use 4 spaces per indentation level.
-Example:
+* Example:
 Def long_function_name()
 Printf(“long function name”);
 
