@@ -11,5 +11,13 @@ In the following project, we choose sphinx as our documentation tool. In general
 
 [Producing Documentation]( https://www.youtube.com/watch?v=PJ9nM7HoQ-Y)
 
+# Sample code and its documentation:
+
+![](https://user-images.githubusercontent.com/80451777/111518336-2d451d80-8780-11eb-984c-cdb8f2da7ac8.png)
+
+
+
+![](https://user-images.githubusercontent.com/80451777/111518358-346c2b80-8780-11eb-9012-c1d987579670.png)
+
 
 
