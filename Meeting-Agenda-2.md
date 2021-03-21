@@ -17,5 +17,6 @@
 ## General Items
 =============
 
-* Assign two members to prepare the use case diagram.
+* Assign one member to prepare the use case diagram.
+* Each member should write the extensive use case based on the user stories topics.
 * Each team member should have idea about the tools we will use(PYTHON,DJANGO)
