@@ -18,5 +18,4 @@
 =============
 
 * Assign two members to prepare the use case diagram.
-* Each team member should come up with their draft for the homepage
 * Each team member should have idea about the tools we will use(PYTHON,DJANGO)
