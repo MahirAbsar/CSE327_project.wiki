@@ -16,7 +16,7 @@
 **Actions**
 ======= 
 * i. Research on coding standards 
-* ii. Research on Doxygen documentation tool
+* ii. Research on sphinx documentation tool
 
  |Action|Allocated team member|Deadline |  
 |:------|:-------------------:|:--------|                          
