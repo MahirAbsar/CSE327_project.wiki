@@ -5,17 +5,18 @@
            Md. Nahid Akhter(NA), Riaz Rahman Rafi (RR)               
 
 **Start Time:** 10.00pm 
+
 **End Time:** 10.40pm
 
-**Decisions **
+**Decisions**
 ========= 
 * We choose python as the programming language
-* We choose django as the framework
+* We choose Django as the framework
 
-**Actions **
+**Actions**
 ======= 
-* 1. Research on coding standards 
-* 2. Research on Doxygen documentation tool
+* i. Research on coding standards 
+* ii. Research on Doxygen documentation tool
 
  |Action|Allocated team member|Deadline |  
 |:------|:-------------------:|:--------|                          
