@@ -17,11 +17,13 @@
 ======= 
 * i. Draw use case diagram
 * ii. Write extended use case
+* iii. Gather knowledge about Django
 
  |Action|Allocated team member|Deadline |  
 |:------|:-------------------:|:--------|                          
 | Action-i | NA  |21/03/2021 |
-| Action-ii| JF, MA, RR |23/03/2021 |
+| Action-ii| NA,JF, MA, RR |23/03/2021 |
+| Action-iii| NA,JF, MA, RR |28/03/2021 |
 
 
  
