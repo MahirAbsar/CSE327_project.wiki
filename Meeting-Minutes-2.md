@@ -8,12 +8,12 @@
 
 **End Time:** 12.49 am
 
-**Decisions **
+**Decisions**
 ========= 
 * We select a coding standard for our project (a sample is uploaded in Github wiki)
 * “Sphinx” was decided as our documentation tool
 
-**Actions **
+**Actions**
 ======= 
 * i. Draw use case diagram
 * ii. Write extended use case
