@@ -34,8 +34,8 @@ Exception name will follow camel casing notations.
 * Indentation:
 We will use 4 spaces per indentation level.
 * Example:
-Def long_function_name()
-Printf(“long function name”);
+Def long_function_name()\
+    Printf(“long function name”);
 
 
 
