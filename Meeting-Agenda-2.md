@@ -5,7 +5,7 @@
 ## Information Updates/Reminders
 =============================
 
-* The next 1 week, we are going to prepare the use case diagram, a sample draft of our homepage and gain knowledge about the framework and tools we will be using. 
+* The next 1 week, we are going to prepare the use case diagram, extended use case, and gain knowledge about the framework and tools we will be using. 
 
 ## Decisions Needed
 ================
