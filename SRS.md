@@ -21,7 +21,7 @@ March 11th, 2021
 
 **Purpose**
 
-The purpose of Software Requirements Specification (SRS) is to specify the description and specification for our web application &quot;Food Wagon&quot;. This document will clearly point out what we want to do with our project, how the client will interact with the system and how the admin will interact with it, also other developers will have a clear idea about our project when they go through this SRS and we can modify it later on.
+The purpose of Software Requirements Specification (SRS) is to specify the description and specification for our web application "Food Wagon". This document will clearly point out what we want to do with our project, how the client will interact with the system, and how the admin will interact with it, also other developers will have a clear idea about our project when they go through this SRS and we can modify it later on.
 
 **Document Conventions**
 
@@ -33,24 +33,24 @@ The purpose of Software Requirements Specification (SRS) is to specify the descr
 
 **Intended Audience and Reading Suggestions**
 
-The intended audiences are Clients, Developers and Project Manager who will evaluate this project. Keeping readability in mind, we have not used any technical terms in this SRS of our project so that everybody can understand it properly. In addition, we have made this system a single vendor system for simplicities sake. For proper understanding, a reader should start sequentially as mentioned on the table of contents.
+The intended audiences are Clients, Developers, and Project Manager who will evaluate this project. Keeping readability in mind, we have not used any technical terms in this SRS of our project so that everybody can understand it properly. In addition, we have made this system a single vendor system for simplicity's sake. For proper understanding, a reader should start sequentially as mentioned in the table of contents.
 
   
  **Product Scope**
 
-The purpose of this web application is to make it easier for people to order food specially, during this pandemic period. Also our objective is to make the user interface accessible to every age of people so that even an old person can easily get what he or she wants if that person has access to internet. Most of the current similar type application do not offer that much flexibility.
+The purpose of this web application is to make it easier for people to order food especially, during this pandemic period. Also, our objective is to make the user interface accessible to every age of people so that even an old person can easily get what he or she wants if that person has access to the internet. Most of the current similar type applications do not offer that much flexibility.
 
 
 **Risk Definition**
 
-The web application has some restrictions in its usability. A customer cannot add a product to their wish-list, they have to add the product directly to the cart. Customers can only search a product by its name, not by its rating. Finally, if the price of a product changes after a customer buys it, then the system will not generate any alert signal for the customer.
+The web application has some restrictions in its usability. A customer cannot add a product to their wish-list, they have to add the product directly to the cart. Customers can only search a product by its name, not by its rating. Finally, if the price of a product changes after a customer buys it, then the system will not generate an alert signal for the customer.
 
 
 **References**
 
 1. &quot;Django documentation | Django documentation | Django.&quot; https://docs.djangoproject.com/en/3.1/ (accessed Mar. 10, 2021).
 
-2. M. O. contributors Jacob Thornton, and Bootstrap, &quot;Introduction.&quot; https://getbootstrap.com/docs/4.0/getting-started/introduction/ (accessed Mar. 10, 2021).
+2. M. O. contributors Jacob Thornton, and Bootstrap, &quot; Introduction.&quot; https://getbootstrap.com/docs/4.0/getting-started/introduction/ (accessed Mar. 10, 2021).
 
 3. &quot;MySQL : MySQL Documentation.&quot; https://dev.mysql.com/doc/ (accessed Mar. 10, 2021).
 
@@ -72,39 +72,39 @@ Each item will have a type, price, title, rating, etc. that will allow the custo
 
 3. **Shopping cart**
 
-The items that the customers ordered along their cumulative price including tax is present in the shopping cart.
+The items that the customers ordered along with their cumulative price including tax are present in the shopping cart.
 
 4. **Payment**
 
-The details of each payment method is needed ensuring smooth transaction. For example, if the customer chooses to pay via card, then the credit card number, customer details, the bank details will be needed.
+The details of each payment method are needed to ensure a smooth transaction. For example, if the customer chooses to pay via card, then the credit card number, customer details, the bank details will be needed.
 
 5. **Order** 
 
-The order details such as the order number, the details of customer associated with the order, the product details of the ordered item, etc. is needed for buying the items.
+The order details such as the order number, the details of the customer associated with the order, the product details of the ordered item, etc. are needed for buying the items.
 
 6. **Admin**
 
-The admin can update, maintain the website and view customer&#39;s details. In order to manage the website properly the admin&#39;s personal information such as id, password and email will be required.
+The admin can update, maintain the website, and view customer&#39;s details. In order to manage the website properly the admin&#39;s personal information such as id, password, and email will be required.
 
 **User Characteristics**
 
-The user is required to have an internet access and have basic understanding about browsing through websites.
+The user is required to have internet access and have a basic understanding of browsing through websites.
 
 **2.2 User Needs**
 
-Our application is built for customers who want to browse thorough different items of our websites and purchase them without visiting the shop physically. The customers are able to search for items, add items to the cart and rate the items that they bought. For the ease of customers there is a FAQ section where the customer can drop questions and also view the previously answered questions regarding some common queries. Likewise, an admin panel is present which can only be accessed by the admins. The admin is able to accept or reject customer requests and also make changes to the website. The admin is also allowed to view customer&#39;s personal information but they aren&#39;t allowed to change that information.
+Our application is built for customers who want to browse through different items on our websites and purchase them without visiting the shop physically. The customers are able to search for items, add items to the cart and rate the items that they bought. For the ease of customers, there is a FAQ section where the customer can drop questions and also view the previously answered questions regarding some common queries. Likewise, an admin panel is present which can only be accessed by the admins. The admin is able to accept or reject customer requests and also make changes to the website. The admin is also allowed to view customer's personal information but they aren't allowed to change that information.
 
 **2.3 Operating Environment**
 
-The user is required to have a system that supports a web browser as our application is web based.
+The user is required to have a system that supports a web browser as our application is web-based.
 
 **2.4 Constraints**
 
 The constraints are as follows-
 
 - Our application is web-based that is no mobile app is developed for this system.
-- The customer needs to first login in order to buy goods from our online shopping system
-- Our system doesn&#39;t have a voice search command for the use
+- The customer needs to the first login in order to buy goods from our online shopping system
+- Our system doesn't have a voice search command for the use
 
 **2.5 Assumptions**
 
@@ -118,7 +118,7 @@ It is assumed that the people who will be using our application will have a good
 
 1. **Register**
 
-As a customer I want a register feature so that I can log into the system.
+As a customer, I want a register feature so that I can log into the system.
 
 **Confirmation**
 
@@ -146,8 +146,8 @@ As a customer, I want a login feature so that I can order items from the site
 
 - Failure
 
-- Display &quot;Incorrect user name try again&quot;, if user name is incorrect
-- Display &quot;Incorrect password try again&quot;, if password is incorrect
+- Display &quot; Incorrect user name try again&quot; if user name is incorrect
+- Display &quot; Incorrect password try again&quot;, if password is incorrect
 - Display &quot;Did you register yet? Register here&quot;, if user is not registered
 - Display &quot;Service unavailable try again later&quot;, if service isn&#39;t available
 - Account has expired –refer to renewal page
@@ -290,4 +290,3 @@ As a user, I need a FAQ section so that I can get my desired answers regarding t
 | Admin | System administration who is given specific permission for managing and controlling the system |
 | User | A customer visiting the page |
 | Wish | A desirable level of achievement |
-| User | Someone who can access the internet |
