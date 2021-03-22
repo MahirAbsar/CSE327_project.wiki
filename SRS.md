@@ -17,7 +17,7 @@ Riaz Rahman Rafi (ID: 1620590642)
 March 11th, 2021
 
 
-# Introduction
+# 1.Introduction
 
 **Purpose**
 
@@ -261,7 +261,7 @@ As a user, I need a FAQ section so that I can get my desired answers regarding t
 
 **3.2 Non-Functional Requirements**
 
-- **Portability:** Systemrunningononeplatformcaneasilybeconvertedtorunonanotherplatform through cross plat-form technology.
+- **Portability:** Systemrunningononeplatformcaneasilybeconvertedtorunonanotherplatform through cross-platform technology.
 
 - **Reliability:** The ability of the system to behave consistently in a user-acceptable manner when operating within the environment for which the system was intended.
 
@@ -269,15 +269,15 @@ As a user, I need a FAQ section so that I can get my desired answers regarding t
 
 - **Maintainability:** A database is used for maintaining the database and the application server takes care of the site.
 
-- **Security:** Secure access of confidential data (customer information).
+- **Security:** Secure access to confidential data (customer information).
 
-- **User friendly:** System should be easily used by the customer.
+- ** User-friendly:** System should be easily used by the customer.
 
 - **Performance:** Performance should be fast.
 
-- **Efficient:** System should be efficient that it won&#39;t get hang if heavy traffic or order is placed.
+- **Efficient:** System should be efficient that it won&#39;t get hang if heavy traffic or an order is placed.
 
-- **Safety:** Data in the database of system should not loss or damage.
+- **Safety:** Data in the database of the system should not be lost or damaged.
 
 - **Privacy:** Personal data of this system should not disclose to anyone.
 
