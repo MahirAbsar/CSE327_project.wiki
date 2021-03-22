@@ -111,7 +111,7 @@ Confirmation
 •	Display “Incorrect password try again”, if password is incorrect
 •	Display “Did you register yet? Register here”, if user is not registered 
 •	Display “Service unavailable try again later”, if service isn’t available
-•	Account has expired –refer to renewal page
+•	"Account has expired" refer to renewal page
  
 3.	**Product add, update & delete:**
 As an admin of the site I would want an add, update and delete feature for the product so that I can modify my website.
