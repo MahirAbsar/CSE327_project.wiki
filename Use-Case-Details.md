@@ -200,3 +200,75 @@ i) &quot;product quantity exceeded&quot;
 i) Lost connection with the system.
 
 ii) Required URL not found.
+
+# 6. **Use Case Name** - Request Approved
+
+## **Actor** - Admin
+
+## **Scenario** - 
+
+i) User will enter the &quot;Request Approved&quot; bar by clicking it.
+
+ii) Whenever admin login, they will see all the requests given by the customers.
+
+iii) Whenever admin decide these few sorts of requests are valid, then they will approve those.
+
+iv) Whenever admin decide these few sorts of requests are invalid, then they will reject those.
+
+## **Pre-Condition** - 
+
+i) Option is always open for an user.
+
+## **Post-Condition** - 
+
+**Success**- If the request gets approval.
+
+**Failure** –  If the request gets rejection.
+
+## **Exception** - 
+
+i) Lost Connection with the database
+
+ii) Requested topics are not found
+
+# 7. **Use Case Name** : Payment
+
+## **Actor** - Customer/User
+
+**Scenario** - 
+
+i) Add the product if &quot;Add&quot; button is clicked.
+
+ii) Remove the product if &quot;Remove&quot; button is clicked.
+
+iii) Change the quantity of the product.
+
+iv) Progress to the payment age if &quot;Confirm&quot; button is Pressed.
+
+v) Customer have an option whether they will pay it by money transfer system
+
+Or, by cash on delivery.
+
+vi) Save the information in the database.
+
+## **Pre-Condition** - 
+
+i) User must be logged into the system.
+
+ii) User should be on &quot;Payment&quot; page.
+
+**Post-Condition** - 
+
+**Success**– go to the payment page.
+
+**Failure** – 
+
+stay in the &quot;product info&quot; page showing,
+
+&quot;product ran out of stock&quot;
+
+## **Exception** - 
+
+i) Lost connection with the system.
+
+ii) Required URL not found.
