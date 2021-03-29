@@ -4,7 +4,7 @@
 ### Login
 ![Login](https://user-images.githubusercontent.com/80451777/112817793-a60f7800-90a4-11eb-8c3c-fd32a9f1dd77.jpg)
 
-### Request Aprove
+### Request Approve
 ![RequestApproved UI](https://user-images.githubusercontent.com/80451777/112817806-a9a2ff00-90a4-11eb-9981-3dfe97f65e8b.jpg)
 
 ### Homepage
