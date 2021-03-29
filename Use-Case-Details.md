@@ -298,8 +298,9 @@
 
     "product ran out of stock"
 > ## 7. **Use Case Name** : Frequently Asked Questions
-**Actor** - Customer/User
- **Scenario** - 
+**Actor** - Customer/User     
+  
+**Scenario** - 
      1.admin can set up some question over here about the service of this certain website.
      2.user can find it on the homepage.
      3.user can make comment on the comment box.
