@@ -29,9 +29,9 @@
     i) You must have the URL of the website
  **Post-condition** - 
 
-    **Successful** -  System displays "Sign up successful" and redirects the user to the homepage of the website
+    Successful -  System displays "Sign up successful" and redirects the user to the homepage of the website
 
-    **Unsuccessful** - i) System displays that "email format is incorrect"
+    Unsuccessful - i) System displays that "email format is incorrect"
 
                       ii) System displays "Password is already taken, try something new"
 
@@ -39,7 +39,7 @@
 
                       iv) System displays "Password and the confirmed password doesn't match"
 
-    **Exception** - Stay on the same page
+    Exception - Stay on the same page
 
 
 
@@ -75,15 +75,15 @@
 
 **Post-condition** - 
 
-    **Successful**- Redirect the user to the homepage of the website
+    Successful- Redirect the user to the homepage of the website
 
-    **Unsuccessful**- 
+    Unsuccessful- 
 
                     i) System displays "User ID is incorrect!! Please enter the ID again"
 
                     ii) System displays "Password is wrong!! Enter the password again"
 
-    **Exception** - Stay in the same page
+    Exception - Stay in the same page
 
 
 > ## 3. **Use case title** - Create,Read,Update or Delete Product
@@ -116,11 +116,11 @@
 
 **Post-condition** - 
 
-    **Successful** - Display the product on the webpage
+    Successful - Display the product on the webpage
 
-    **Unsuccessful** -  Product isn't displayed on the webpage
+    Unsuccessful -  Product isn't displayed on the webpage
 
-    **Exception** - 
+    Exception - 
 
                    i) Stay on the same page
 
@@ -151,11 +151,11 @@
 
 **Post-Condition** - 
 
-    **Success**- Go to that products page if the item is found
+    Success- Go to that products page if the item is found
 
-    **Unsuccessful** – "No Item Found" will be shown
+    Unsuccessful – "No Item Found" will be shown
 
-    **Exception** - 
+    Exception - 
                     i)Stay in the same page
                     ii)Display,"No connection"
 
@@ -192,9 +192,9 @@
 
  **Post-Condition** - 
 
-    **Success** – go to the payment page.
+    Success – go to the payment page.
 
-    **Failure** – stay in the "product info" page shows,
+    Failure – stay in the "product info" page shows,
 
                   i) "product ran out of stock",
 
@@ -232,9 +232,9 @@
 
 **Post-Condition** - 
 
-                    **Success**- If the request gets approval.
+                    Success- If the request gets approval.
 
-                    **Failure** –  If the request gets rejection.
+                    Failure –  If the request gets rejection.
  
 
 > ## 7. **Use Case Name** : Payment
@@ -271,9 +271,9 @@
 
 **Post-Condition** - 
 
-    **Success**– go to the payment page.
+    Success– go to the payment page.
 
-    **Failure** – 
+    Failure – 
 
     stay in the "product info" page shows,
 
