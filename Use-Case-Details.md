@@ -1,4 +1,5 @@
-> ### 1. **Use case title** - Register
+> ### **1. Use case title** - Register
+
 
  **Actor** - User
 
@@ -39,6 +40,7 @@
                       iv) System displays "Password and the confirmed password doesn't match"
 
     **Exception** - Stay on the same page
+
 
 
 > ## 2. **Use case title** - Login
@@ -83,6 +85,7 @@
 
     **Exception** - Stay in the same page
 
+
 > ## 3. **Use case title** - Create,Read,Update or Delete Product
 
 **Actor** - Admin
@@ -123,6 +126,7 @@
 
                    ii) Database connection is lost
 
+
 > ## 4. **Use Case title** - Searching
 
 **Actor** - Customer/User
@@ -154,6 +158,7 @@
     **Exception** - 
                     i)Stay in the same page
                     ii)Display,"No connection"
+
 
 > ## 5. **Use Case title** - Add to Cart
 
