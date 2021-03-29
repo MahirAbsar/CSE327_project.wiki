@@ -298,6 +298,7 @@
 
     "product ran out of stock"
 > ## 7. **Use Case Name** : Frequently Asked Questions
+ 
 **Actor** - Customer/User     
   
 **Scenario** - 
@@ -322,8 +323,40 @@
 
     Failure – 
 
-    stay in the home page shows
+    stay in the home page
   
+> ## 5. **Use Case title** - Ratings
+   
+**Actor** - Customer/User 
+
+**Scenario** - 
+     1.user can go into this page by clicking on the ratings option on the home page.
+ 
+     2.user can rate it by clicking on the stars.
+
+     3.user can make comment on the comment box.
+
+     4.user can comment on the comment box by clicking the post button.
+ 
+     5.user can attach a file by clicking on the attach sign.
+**Exception** - 
+
+    i) Lost connection with the system.
+
+    ii) Required URL not found.
+**Pre-Condition** - 
+
+    i) User must be logged into the system.
+
+    ii) User should be on the ratings page.
+
+**Post-Condition** - 
+
+    Success– go to the FAQ page.
+
+    Failure – 
+
+    stay in the home page 
 
 
     
