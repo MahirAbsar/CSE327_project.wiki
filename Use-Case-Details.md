@@ -1,274 +1,276 @@
-## 1. **Use case title** - Register
+> ### 1. **Use case title** - Register
 
-## **Actor** - User
+ **Actor** - User
 
-## **Scenario** -  
-i) Input user first name and last name
+ **Scenario** -  
 
-ii) Input user ID
+    i) Input user first name and last name
 
-iii) Enter a valid email address
+    ii) Input user ID
 
-iv) Enter a password that consists of both letters and numbers
+    iii) Enter a valid email address
 
-v) Confirm your password
+    iv) Enter a password that consists of both letters and numbers
 
-vi) Click on the &quot;sign up&quot; option
+    v) Confirm your password
 
-vii) Save user information on the database
+    vi) Click on the &quot;sign up&quot; option
 
-## **Exception** - 
+    vii) Save user information on the database
 
-i) No connection
+ **Exception** - 
 
-ii) Required page not found
+    i) No connection
 
-## **Pre-condition** - 
+    ii) Required page not found
+ **Pre-condition** - 
 
-i) You must have the URL of the website
+    i) You must have the URL of the website
+ **Post-condition** - 
 
-## **Post-condition** - 
+    **Successful** -  System displays &quot;Sign up successful&quot; and redirects the user to the homepage of the website
 
-**Successful** - System displays &quot;Sign up successful&quot; and redirects the user to the homepage of the website
+    **Unsuccessful** - i) System displays that &quot;email format is incorrect&quot;
 
-**Unsuccessful** - 
+                      ii) System displays &quot;Password is already taken, try something new&quot;
 
-i) System displays that &quot;email format is incorrect&quot;
+                      iii) System displays &quot;Password doesn&#39;t match the given constraints&quot;
 
-ii) System displays &quot;Password is already taken, try something new&quot;
+                      iv) System displays &quot;Password &amp; the confirmed password doesn&#39;t match&quot;
 
-iii) System displays &quot;Password doesn&#39;t match the given constraints&quot;
-
-iv) System displays &quot;Password &amp; the confirmed password doesn&#39;t match&quot;
-
-**Exception** - Stay in the same page
+    **Exception** - Stay in the same page
 
 
-# 2. **Use case title** - Login
+> ## 2. **Use case title** - Login
 
-## **Actor** - User/Admin
+ **Actor** - User/Admin
 
-## **Scenario** - 
+**Scenario** - 
 
-i) Input user ID
+    i) Input user ID
 
-ii) Input user&#39;s password
+    ii) Input user&#39;s password
 
-iii) Check user ID and password to see if the user is valid
+    iii) Check user ID and password to see if the user is valid
 
-iv) Save the ID
+    iv) Save the ID
 
-v) Save the password if user clicks &quot;remember me&quot;
+    v) Save the password if user clicks &quot;remember me&quot;
 
-vi) If the user clicks on forgot password
+    vi) If the user clicks on forgot password
 
-vii) System asks the user to input new password and save the new password
-
-## **Exception** - 
-
-i) No connection
-
-ii) Required page not found
-
-## **Pre-condition** - 
-
-i) You must have the URL of the website
-
-## **Post-condition** - 
-
-**Successful**- Redirect the user to the homepage of the website
-
-**Unsuccessful**- 
-
-i) System displays &quot;User ID is incorrect!! Please enter the ID again&quot;
-
-ii) System displays &quot;Password is wrong!! Enter the password again&quot;
-
-**Exception** - Stay in the same page
-
-# 3. **Use case title** - Create,Read,Update or Delete Product
-
-## **Actor** - Admin
-
-## **Scenario** - 
-
-i) Add a unique product ID to the database
-
-ii) Add product price, product image, product rating, product description and product quantity
-
-iii) If required delete the product by running a database query
-
-iv) Update the product&#39;s attributes by running a database query if needed
-
-v) Save the changes on the database
-
-vi) Write a database query to fetch the product information
-
-## **Exception** - 
-
-i) No database connection
-
-ii) Required page not found
-
-## **Pre-condition** - 
-i) You must have the URL of the website and must have access to the database
-
-## **Post-condition** - 
-
-**Successful** - 
-
-i) Display the product on the webpage
-
-**Unsuccessful** - 
-
-i) Product isn&#39;t displayed in the webpage
+    vii) System asks the user to input new password and save the new password
 
 **Exception** - 
 
-i) Stay on the same page
+    i) No connection
 
-ii) Database connection is lost
+    ii) Required page not found
 
-# 4. **Use Case title** - Searching
+**Pre-condition** - 
 
-## **Actor** - Customer/User
+    i) You must have the URL of the website
 
-## **Scenario** - 
+**Post-condition** - 
 
-i) Enter the Name of the product on the search bar.
+    **Successful**- Redirect the user to the homepage of the website
 
-ii) Click the suggested name that comes up which matches with the typed name or the model.
+    **Unsuccessful**- 
 
-iii) Whenever use focuses on the search bar, his search history will be shown
+                    i) System displays &quot;User ID is incorrect!! Please enter the ID again&quot;
 
-## **Pre-Condition** - 
+                    ii) System displays &quot;Password is wrong!! Enter the password again&quot;
 
-i) Search bar is available in all the pages except the &quot;Billing Info&quot; page.
+    **Exception** - Stay in the same page
 
-## **Post-Condition** - 
+> ## 3. **Use case title** - Create,Read,Update or Delete Product
 
-**Success**- Go to that products page if the item is found
+**Actor** - Admin
 
-**Failure** – &quot;No Item Found&quot; will be shown
+**Scenario** - 
 
-## **Exception** - 
+    i) Add a unique product ID to the database
 
-i) Lost Connection with the database
+    ii) Add product price, product image, product rating, product description and product quantity
 
-ii) Required Page not found
+    iii) If required delete the product by running a database query
 
-# 5. **Use Case title** - Add to Cart
+    iv) Update the product&#39;s attributes by running a database query if needed
 
-## **Actor** - Customer/User
+    v) Save the changes on the database
 
-## **Scenario** - 
+    vi) Write a database query to fetch the product information
 
-i) Add the product if &quot;Add&quot; button is clicked.
+**Exception** - 
 
-ii) &quot;You sure you want to Add it&quot; prompt will be displayed.
+    i) No database connection
 
-iii) Remove the product if &quot;X&quot; button is clicked.
+    ii) Required page not found
 
-iv) Change the quantity of the product.
+ **Pre-condition** - 
 
-v) Progress to the payment age if &quot;Confirm&quot; button is Pressed
+    i) You must have the URL of the website and must have access to the database
 
-vi) Save the information in the database.
+**Post-condition** - 
 
-## **Pre-Condition** - 
+    **Successful** - Display the product on the webpage
 
-i) User must be logged into the system.
+    **Unsuccessful** -  Product isn&#39;t displayed in the webpage
 
-ii) User should be on &quot;user name&#39;s Cart&quot; page.
+    **Exception** - 
 
-## **Post-Condition** - 
+                   i) Stay on the same page
 
-**Success** – go to the payment page.
+                   ii) Database connection is lost
 
-**Failure** – stay in the &quot;product info&quot; page showing,
+> ## 4. **Use Case title** - Searching
 
-i) &quot;product ran out of stock&quot;,
+**Actor** - Customer/User
 
-Or,
+**Scenario** - 
 
-Stay in the &quot;user name&#39;s cart&quot; page showing
+    i) Enter the Name of the product on the search bar.
 
-i) &quot;product quantity exceeded&quot;
+    ii) Click the suggested name that comes up which matches with the typed name or the model.
 
-## **Exception:** 
+    iii) Whenever use focuses on the search bar, his search history will be shown
 
-i) Lost connection with the system.
+**Exception** - 
 
-ii) Required URL not found.
+    i) Lost Connection with the database
 
-# 6. **Use Case Name** - Request Approved
+    ii) Required Page not found
 
-## **Actor** - Admin
+**Pre-Condition** - 
 
-## **Scenario** - 
+    i) Search bar is available in all the pages except the &quot;Billing Info&quot; page.
 
-i) User will enter the &quot;Request Approved&quot; bar by clicking it.
+**Post-Condition** - 
 
-ii) Whenever admin login, they will see all the requests given by the customers.
+    **Success**- Go to that products page if the item is found
 
-iii) Whenever admin decide these few sorts of requests are valid, then they will approve those.
+    **Unsuccessful** – &quot;No Item Found&quot; will be shown
 
-iv) Whenever admin decide these few sorts of requests are invalid, then they will reject those.
+    **Exception** - 
+                    i)Stay in the same page
+                    ii)Display,"No connection"
 
-## **Pre-Condition** - 
+> ## 5. **Use Case title** - Add to Cart
 
-i) Option is always open for an user.
+**Actor** - Customer/User
 
-## **Post-Condition** - 
+**Scenario** - 
 
-**Success**- If the request gets approval.
+    i) Add the product if &quot;Add&quot; button is clicked.
 
-**Failure** –  If the request gets rejection.
+    ii) &quot;You sure you want to Add it&quot; prompt will be displayed.
 
-## **Exception** - 
+    iii) Remove the product if &quot;X&quot; button is clicked.
 
-i) Lost Connection with the database
+    iv) Change the quantity of the product.
 
-ii) Requested topics are not found
+    v) Progress to the payment age if &quot;Confirm&quot; button is Pressed
 
-# 7. **Use Case Name** : Payment
+    vi) Save the information in the database.
 
-## **Actor** - Customer/User
+**Exception:** 
 
-## **Scenario** - 
+    i) Lost connection with the system.
 
-i) Add the product if &quot;Add&quot; button is clicked.
+    ii) Required URL not found.
 
-ii) Remove the product if &quot;Remove&quot; button is clicked.
+ **Pre-Condition** - 
 
-iii) Change the quantity of the product.
+    i) User must be logged into the system.
 
-iv) Progress to the payment age if &quot;Confirm&quot; button is Pressed.
+    ii) User should be on &quot;user name&#39;s Cart&quot; page.
 
-v) Customer have an option whether they will pay it by money transfer system
+ **Post-Condition** - 
 
-Or, by cash on delivery.
+    **Success** – go to the payment page.
 
-vi) Save the information in the database.
+    **Failure** – stay in the &quot;product info&quot; page showing,
 
-## **Pre-Condition** - 
+                  i) &quot;product ran out of stock&quot;,
 
-i) User must be logged into the system.
+                  Or,
 
-ii) User should be on &quot;Payment&quot; page.
+                  Stay in the &quot;user name&#39;s cart&quot; page showing
 
-## **Post-Condition** - 
+                  i) &quot;product quantity exceeded&quot;
 
-**Success**– go to the payment page.
 
-**Failure** – 
 
-stay in the &quot;product info&quot; page showing,
+> ## 6. **Use Case Name** - Request Approved
 
-&quot;product ran out of stock&quot;
+**Actor** - Admin
 
-## **Exception** - 
+**Scenario** - 
 
-i) Lost connection with the system.
+    i) User will enter the &quot;Request Approved&quot; bar by clicking it.
 
-ii) Required URL not found.
+    ii) Whenever admin login, they will see all the requests given by the customers.
+
+    iii) Whenever admin decide these few sorts of requests are valid, then they will approve those.
+
+    iv) Whenever admin decide these few sorts of requests are invalid, then they will reject those.
+
+**Exception** - 
+
+                i) Lost Connection with the database
+
+                ii) Requested topics are not found
+
+**Pre-Condition** - 
+
+                    i) Option is always open for an user.
+
+**Post-Condition** - 
+
+                    **Success**- If the request gets approval.
+
+                    **Failure** –  If the request gets rejection.
+ 
+
+> ## 7. **Use Case Name** : Payment
+
+**Actor** - Customer/User
+
+ **Scenario** - 
+
+    i) Add the product if &quot;Add&quot; button is clicked.
+
+    ii) Remove the product if &quot;Remove&quot; button is clicked.
+
+    iii) Change the quantity of the product.
+
+    iv) Progress to the payment age if &quot;Confirm&quot; button is Pressed.
+
+    v) Customer have an option whether they will pay it by money transfer system
+
+    Or, by cash on delivery.
+
+    vi) Save the information in the database.
+
+**Exception** - 
+
+    i) Lost connection with the system.
+
+    ii) Required URL not found.
+
+**Pre-Condition** - 
+
+    i) User must be logged into the system.
+
+    ii) User should be on &quot;Payment&quot; page.
+
+**Post-Condition** - 
+
+    **Success**– go to the payment page.
+
+    **Failure** – 
+
+    stay in the &quot;product info&quot; page showing,
+
+    &quot;product ran out of stock&quot;
+
