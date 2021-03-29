@@ -297,7 +297,7 @@
     stay in the "product info" page shows,
 
     "product ran out of stock"
-    "product ran out of stock"
+    
   
 
 
