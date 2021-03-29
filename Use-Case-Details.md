@@ -86,7 +86,7 @@ ii) System displays &quot;Password is wrong!! Enter the password again&quot;
 
 **Exception** - Stay in the same page
 
-# 3. **Use case title** - CRUD
+# 3. **Use case title** - Create,Read,Update or Delete Product
 
 ## **Actor** - Admin
 
@@ -129,7 +129,7 @@ i) Stay on the same page
 
 ii) Database connection is lost
 
-# **Use Case title** - Searching
+# 4. **Use Case title** - Searching
 
 ## **Actor** - Customer/User
 
@@ -157,7 +157,7 @@ i) Lost Connection with the database
 
 ii) Required Page not found
 
-# **Use Case title** - Add to Cart
+# 5. **Use Case title** - Add to Cart
 
 ## **Actor** - Customer/User
 
