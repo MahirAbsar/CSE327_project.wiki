@@ -235,7 +235,7 @@ ii) Requested topics are not found
 
 ## **Actor** - Customer/User
 
-**Scenario** - 
+## **Scenario** - 
 
 i) Add the product if &quot;Add&quot; button is clicked.
 
@@ -257,7 +257,7 @@ i) User must be logged into the system.
 
 ii) User should be on &quot;Payment&quot; page.
 
-**Post-Condition** - 
+## **Post-Condition** - 
 
 **Success**– go to the payment page.
 
