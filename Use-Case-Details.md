@@ -297,7 +297,7 @@
     stay in the "product info" page shows,
 
     "product ran out of stock"
-> ## 7. **Use Case Name** : Frequently Asked Questions
+> ## 8. **Use Case Name** : Frequently Asked Questions
  
 **Actor** - Customer/User     
   
@@ -325,7 +325,7 @@
 
     stay in the home page
   
-> ## 5. **Use Case title** - Ratings
+> ## 9. **Use Case title** - Ratings
    
 **Actor** - Customer/User 
 
