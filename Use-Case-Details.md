@@ -302,13 +302,29 @@
   
 **Scenario** - 
      1.admin can set up some question over here about the service of this certain website.
+ 
      2.user can find it on the homepage.
+
      3.user can make comment on the comment box.
 **Exception** - 
 
     i) Lost connection with the system.
 
     ii) Required URL not found.
+**Pre-Condition** - 
+
+    i) User must be logged into the system.
+
+    ii) User should be on the FAQs page.
+**Post-Condition** - 
+
+    Success– go to the FAQ page.
+
+    Failure – 
+
+    stay in the home page shows
+  
+
 
     
   
