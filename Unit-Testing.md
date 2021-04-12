@@ -17,6 +17,27 @@ A test runner is a component which orchestrates the execution of tests and provi
 The unittest module provides a rich set of tools for constructing and running tests. This section demonstrates that a small subset of the tools suffices to meet the needs of most users.
 Here is a short script to test three-string methods:
 
+      import unittest
+
+  
+      class TestStringMethods(unittest.TestCase):
+
+    def test_upper(self):
+        self.assertEqual('foo'.upper(), 'FOO')
+
+    def test_isupper(self):
+        self.assertTrue('FOO'.isupper())
+        self.assertFalse('Foo'.isupper())
+
+    def test_split(self):
+        s = 'hello world'
+        self.assertEqual(s.split(), ['hello', 'world'])
+        # check that s.split fails when the separator is not a string
+        with self.assertRaises(TypeError):
+            s.split(2)
+
+if __name__ == '__main__':
+    unittest.main()
 # Usage
 * Import unittest
 * Test name must start with test_
@@ -63,4 +84,5 @@ class TestCalc(unittest.TestCase):
 
 
 if __name__ == '__main__':
+ 
     unittest.main()
