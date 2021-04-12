@@ -15,29 +15,10 @@ A test suite is a collection of test cases, test suites, or both. It is used to 
 A test runner is a component which orchestrates the execution of tests and provides the outcome to the user. The runner may use a graphical interface, a textual interface, or return a special value to indicate the results of executing the tests.
 # Basic Example
 The unittest module provides a rich set of tools for constructing and running tests. This section demonstrates that a small subset of the tools suffices to meet the needs of most users.
-Here is a short script to test three-string methods:
+  Here is the example:
 
-      import unittest
-
-  
-      class TestStringMethods(unittest.TestCase):
-
-    def test_upper(self):
-        self.assertEqual('foo'.upper(), 'FOO')
-
-    def test_isupper(self):
-        self.assertTrue('FOO'.isupper())
-        self.assertFalse('Foo'.isupper())
-
-    def test_split(self):
-        s = 'hello world'
-        self.assertEqual(s.split(), ['hello', 'world'])
-        # check that s.split fails when the separator is not a string
-        with self.assertRaises(TypeError):
-            s.split(2)
-
-if __name__ == '__main__':
-    unittest.main()
+<img width="963" alt="Unit_Test_1" src="https://user-images.githubusercontent.com/80451777/114368359-2d79e280-9b9f-11eb-81bd-0899c3ad297d.png">
+      
 # Usage
 * Import unittest
 * Test name must start with test_
@@ -64,25 +45,3 @@ import unittest
 import calc
 
 
-class TestCalc(unittest.TestCase):
-
-    def test_add(self):
-        self.assertEqual(calc.add(10, 20), 30)
-        self.assertEqual(calc.add(-5, 15), 10)
-
-    def test_subtract(self):
-        self.assertEqual(calc.subtract(50, 30), 20)
-        self.assertEqual(calc.subtract(5, 15), -10)
-
-    def test_multiply(self):
-        self.assertEqual(calc.multiply(10, 20), 200)
-        self.assertEqual(calc.multiply(3, -9), -27)
-
-    def test_divide(self):
-        self.assertEqual(calc.divide(50, 10), 5)
-        self.assertEqual(calc.divide(28, 4), 7)
-
-
-         if __name__ == '__main__':
- 
-    unittest.main()
