@@ -24,24 +24,28 @@ The unittest module provides a rich set of tools for constructing and running te
 * Test name must start with test_
 * From terminal run command: python file_name.py
 # Testing these methods:
-def add(x, y):
+   
+  
+    def add(x, y):
+      
     return x + y
 
 
-def subtract(x, y):
-    return x - y
+   
+    def subtract(x, y):
+     
+       return x - y
+
+ 
+    def multiply(x, y):
+       return x * y
 
 
-def multiply(x, y):
-    return x * y
-
-
-def divide(x, y):
-    if y == 0:
-        raise ValueError('Can not divide by zero!')
-    return x / y
+      def divide(x, y):
+       if y == 0:
+             raise ValueError('Can not divide by zero!')
+          return x / y
 # Test Class
-import unittest
-import calc
+  <img width="960" alt="Unit_Test_2" src="https://user-images.githubusercontent.com/80451777/114368423-379be100-9b9f-11eb-87c4-c46f8d78a03c.png">
 
 
