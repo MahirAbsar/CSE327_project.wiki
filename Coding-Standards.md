@@ -35,7 +35,7 @@ import os
 
 #### 5. Class name:
 Class name will follow camel casing notations.
-   * Example: class myclass
+   * Example: class Myclass
 
 #### 6. Exception name:
 Exception name will follow camel casing notations. 
