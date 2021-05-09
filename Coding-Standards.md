@@ -31,7 +31,7 @@ It would be the same as variable name.
 To import a model or any package, we will use lower case letters. For multiple word format, they should be separated by an underscore (_).
    * Example:
 import os
-     from first_app import views
+     from First_App import views
 
 #### 5. Class name:
 Class name will follow pascal casing notations.
