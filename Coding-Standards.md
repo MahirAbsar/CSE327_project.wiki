@@ -34,8 +34,8 @@ import os
      from first_app import views
 
 #### 5. Class name:
-Class name will follow camel casing notations.
-   * Example: class Myclass
+Class name will follow pascal casing notations.
+   * Example: class MyClass
 
 #### 6. Exception name:
 Exception name will follow camel casing notations. 
